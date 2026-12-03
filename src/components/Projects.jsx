@@ -3,6 +3,7 @@ import image from "../assets/image.png";
 import image2 from "../assets/image2.png";
 import image3 from "../assets/image3.png";
 import shopnow from "../assets/shopnow.jpg";
+import careerai from "../assets/careerai.png";
 import { FaGithub } from "react-icons/fa";
 
 const projects = [
@@ -40,6 +41,13 @@ const projects = [
         title: "EventFinder",
         demoLink: "https://event-finder-zeta.vercel.app/",
         github: "https://github.com/faithobetta/EventFinder",
+    },
+    {
+        id: 6,
+        image: careerai,
+        title: "CareerAI",
+        demoLink: "career-ai-iota-indol.vercel.app",
+        github: "https://github.com/faithobetta/career-ai",
     },
    
 ];
